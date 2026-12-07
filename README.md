@@ -95,12 +95,6 @@ A small example dataset is provided in `example_data/` (including PDB-derived in
   - Immunogenicity screening via NetMHCpan (MHC-I and MHC-II)
   - Motif repetition control to improve expressibility
 
-- **`netMHCpan-4.1`**  
-  Command-line tool for MHC class I binding prediction.  
-
-- **`netMHCIIpan-4.1`**  
-  Command-line tool for MHC class II binding prediction.  
-
 ## 🛠 External Tools
 
 - [**S4PRED**](https://github.com/psipred/s4pred)  
